@@ -12,39 +12,31 @@ date: 2026-01-09
 
   - [ ] **1. Which learning goals from the syllabus are you most excited about?** 
 
-Honestly, I am excited to make professional, beautiful visualizations. In undergrad, I made millions of info graphics and educational material on canva, but I am SO eagar for the freedom and customizations of R, When entering this program, I was most interested in this class, with its goals of effective, responsible, accessible, and aesthetically-pleasing visualizations. Most importantly, good and meaningful data visualizations is how we communicate our findings to the public. 
+Honestly, I am excited to make professional, beautiful visualizations. In undergrad, I made millions of info graphics and educational material on canva and graphs on excel, but I am SO eagar for the freedom and customization of R, When entering this program, this class stood out to me because of its focus on creating effective and aesthetically pleasing visualizations. Most importantly, meaningful data visualizations is how we communicate our findings to the public; therefore, this skill is essential for becoming an effective data scientist.
 
 
   - [ ] **2. What do you hope to get out of this class?**
 
-I hope to get knowledge on how to make data visualizations that are 
+I hope to gain the foundational skills I need for my career. I want to become a proficient data scientist, and I hope this class will help me achieve that by equipping me with the tools needed to support scientific progress.
 
   - [ ] **3. How do you plan on accomplishing your learning goals for this course? *Note:* be specific here! Instead of writing, “I will complete homework assignments” or “I will study,” you can make these more specific strategies: “I will create a schedule to map out assignments“ (elaborate on this), “I will use the homework assignments as opportunities to practice X,” I will communicate with classmates to ask for help after trying X,” “I will participate in online learning communities, such as TidyTuesday...” etc.**
 
-   Your answer here 
+When professors spring up new assignments or to-dos, I struggle to remember to do them. To solve this and stay on top of assignments, I just downloaded notion. Notion is a free websites to help me keep track of all the small assignment. To practice the skills from class, I always review the class material by re-typing them into my "R Everything" notes which is a collection of all important R information from most classes. 
 
-
-
-
-## (Optional) Help me get to know you better!
 
   - [ ] **1. Where are you coming from (e.g. “I recently finished my undergraduate degree”, “I've been working in industry X for Y years”)?** 
 
 I recently finished my undergraduate degree at University of Tampa. 
 
-  - [ ] **5. How confident do you feel in your data visualization skills? Why?**
-
-Decently confident because I feel like, using the skills from this program so far, I can create a simple graph quickly. I am mostly confident in my ability to learn the skills from this class! 
-
   - [ ] **7. What have you struggled with in the past in other graduate-level courses? Why?**
 
-Your answer here 
+I have struggled when a professor uses multiple communication methods for important information. It makes it easier to miss necessary information. 
 
   - [ ] **10. What activity(ies) (outside of school / work) brings you the most joy? How do you plan to incorporate that activity into your schedule this quarter (if at all)? If you are unable to do so, is there something else you can plan to do that will bring you similar joy?** 
 
-Sports! In MEDS, we play soccer once or twice a week. If no soccer is scheduled, we plan volleyball and/or Frisbee. Also, Henry and I are training for a Triathlon right now! So we are 
+Sports! In MEDS, we play soccer once or twice a week. If soccer is not scheduled, we plan volleyball and/or Frisbee. Also, Henry and I are training for a Triathlon right now! We are training about every day. I plan to train in the morning (when I would typically be sleeping). I also am good at prioritizing my to-do list and time-managing the activities to fit together. 
 
   - [ ] **11. What is a piece of media you enjoyed recently (e.g. music, book, movie, meme)?** 
   
-Just read the Housemaid series! Super good books! They just came out with a movie of the first book.
+Just read the Housemaid series (before the movie came out)! Super good books. 
 
