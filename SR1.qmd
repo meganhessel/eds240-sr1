@@ -4,39 +4,36 @@ author: Megan Hessel
 date: 2026-01-09
 ---
 
-::: {.callout-note}
+::: callout-note
 *For the full assignment description and grading specifications, please see the course website: <https://eds-240-data-viz.github.io/course-materials/assignments/SR1-precourse.html>*
 :::
 
-## Outline your learning goals & plan: 
+## Outline your learning goals & plan:
 
-  - [ ] **1. Which learning goals from the syllabus are you most excited about?** 
+**1. Which learning goals from the syllabus are you most excited about?**
 
-Honestly, I am excited to make professional, beautiful visualizations. In undergrad, I made millions of info graphics and educational material on canva and graphs on excel, but I am SO eagar for the freedom and customization of R, When entering this program, this class stood out to me because of its focus on creating effective and aesthetically pleasing visualizations. Most importantly, meaningful data visualizations is how we communicate our findings to the public; therefore, this skill is essential for becoming an effective data scientist.
+Honestly, I am excited to make professional, beautiful visualizations. In undergrad, I made several infographics and educational material on canva and graphs on excel, but I am SO eagar for the freedom and customization of R, When entering this program, this class stood out to me because of its focus on creating effective and aesthetically pleasing visualizations. Most importantly, meaningful data visualizations is how we communicate our findings to the public; therefore, this skill is essential for becoming an effective data scientist.
 
-
-  - [ ] **2. What do you hope to get out of this class?**
+**2. What do you hope to get out of this class?**
 
 I hope to gain the foundational skills I need for my career. I want to become a proficient data scientist, and I hope this class will help me achieve that by equipping me with the tools needed to support scientific progress.
 
-  - [ ] **3. How do you plan on accomplishing your learning goals for this course? *Note:* be specific here! Instead of writing, “I will complete homework assignments” or “I will study,” you can make these more specific strategies: “I will create a schedule to map out assignments“ (elaborate on this), “I will use the homework assignments as opportunities to practice X,” I will communicate with classmates to ask for help after trying X,” “I will participate in online learning communities, such as TidyTuesday...” etc.**
+**3. How do you plan on accomplishing your learning goals for this course? *Note:* be specific here! Instead of writing, “I will complete homework assignments” or “I will study,” you can make these more specific strategies: “I will create a schedule to map out assignments“ (elaborate on this), “I will use the homework assignments as opportunities to practice X,” I will communicate with classmates to ask for help after trying X,” “I will participate in online learning communities, such as TidyTuesday...” etc.**
 
-When professors spring up new assignments or to-dos, I struggle to remember to do them. To solve this and stay on top of assignments, I just downloaded notion. Notion is a free websites to help me keep track of all the small assignment. To practice the skills from class, I always review the class material by re-typing them into my "R Everything" notes which is a collection of all important R information from most classes. 
+When professors spring up new assignments or to-dos, I struggle to remember to do them. To stay on top of assignments, I just downloaded notion. Notion is a free websites to help me keep track of all the small assignment. To practice the skills from class, I always review the class material by re-typing them into my "R Everything" notes which is a collection of all important R information from most classes.
 
+**4. Where are you coming from (e.g. “I recently finished my undergraduate degree”, “I've been working in industry X for Y years”)?**
 
-  - [ ] **1. Where are you coming from (e.g. “I recently finished my undergraduate degree”, “I've been working in industry X for Y years”)?** 
+I recently finished my undergraduate degree at University of Tampa.
 
-I recently finished my undergraduate degree at University of Tampa. 
+**5. What have you struggled with in the past in other graduate-level courses? Why?**
 
-  - [ ] **7. What have you struggled with in the past in other graduate-level courses? Why?**
+I have struggled when a professor uses multiple communication methods for important information. It makes it easier to miss necessary information.
 
-I have struggled when a professor uses multiple communication methods for important information. It makes it easier to miss necessary information. 
+**6. What activity(ies) (outside of school / work) brings you the most joy? How do you plan to incorporate that activity into your schedule this quarter (if at all)? If you are unable to do so, is there something else you can plan to do that will bring you similar joy?**
 
-  - [ ] **10. What activity(ies) (outside of school / work) brings you the most joy? How do you plan to incorporate that activity into your schedule this quarter (if at all)? If you are unable to do so, is there something else you can plan to do that will bring you similar joy?** 
+Sports! In MEDS, we play soccer once or twice a week. If soccer is not scheduled, we plan volleyball and/or Frisbee. Also, Henry and I are training for a Triathlon right now! We are training about every day. I plan to train in the morning (when I would typically be sleeping). I also am good at prioritizing my to-do list and time-managing the activities to fit together.
 
-Sports! In MEDS, we play soccer once or twice a week. If soccer is not scheduled, we plan volleyball and/or Frisbee. Also, Henry and I are training for a Triathlon right now! We are training about every day. I plan to train in the morning (when I would typically be sleeping). I also am good at prioritizing my to-do list and time-managing the activities to fit together. 
+**7. What is a piece of media you enjoyed recently (e.g. music, book, movie, meme)?**
 
-  - [ ] **11. What is a piece of media you enjoyed recently (e.g. music, book, movie, meme)?** 
-  
-Just read the Housemaid series (before the movie came out)! Super good books. 
-
+Just read the Housemaid series (before the movie came out)! Super good books.
